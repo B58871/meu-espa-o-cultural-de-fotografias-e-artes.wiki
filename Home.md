@@ -5,6 +5,6 @@
           [CREATIVE AND CULTURAL SPACE FOR ARTS AND CINEMA]
   [ROBERTO BARROS EM TRABALHOS CULTURAIS E CINEMA DO POETA (53)]
 
-(https://github.com/user-attachments/assets/388ce147- 
-0d21-4319-adf9-7ca0edbae92b)
+
+![ROBERTO BARROS EM TRABALHOS CULTURAIS E CINEMA DO POETA (53)](https://github.com/user-attachments/assets/55ea6e07-0816-4ec5-a2b5-2b2cd3b1ecfc)
 
